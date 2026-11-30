@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+<defs>
+  <radialGradient id="gold" cx="45%" cy="40%" r="65%">
+    <stop offset="0" stop-color="#f6d98a"/><stop offset=".45" stop-color="#c9952e"/><stop offset=".8" stop-color="#8a6118"/><stop offset="1" stop-color="#5c3f0d"/>
+  </radialGradient>
+  <radialGradient id="gold2" cx="40%" cy="35%" r="70%">
+    <stop offset="0" stop-color="#f8e3a6"/><stop offset="1" stop-color="#b8862c"/>
+  </radialGradient>
+  <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#9aa5a8"/><circle cx="1" cy="1" r=".6" fill="#8b9598"/><circle cx="3" cy="3" r=".5" fill="#a9b3b5"/></pattern>
+  <pattern id="paper" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#ece4d0"/><circle cx="2" cy="2" r=".5" fill="#dcd3bd"/></pattern>
+</defs>
+<rect width="1200" height="240" fill="#0b0a08"/>
+<rect x="8" y="8" width="1184" height="224" fill="none" stroke="#d4a64a" stroke-width="1" opacity=".5"/>
+<rect x="40" y="40" width="160" height="160" fill="url(#paper)"/>
+<rect x="40" y="40" width="160" height="160" fill="#d9534a"/>
+<text x="120" y="135" text-anchor="middle" font-family="Futura, 'Century Gothic', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="900" fill="#0b0a08">01</text>
+<text x="235" y="62" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" letter-spacing="3" fill="#d9534a">SIDE A · TRACK 01</text>
+<text x="232" y="122" font-family="Futura, 'Century Gothic', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="4" fill="#ece4d0">AMADOP</text>
+<rect x="235" y="138" width="60" height="4" fill="#d9534a"/>
+<text x="235" y="172" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="15" fill="#f0c76a">modular microservice blogging platform</text>
+<g><rect x="885.0" y="36" width="110" height="28" fill="none" stroke="#ece4d0" stroke-width="1.3"/><text x="940" y="55" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#ece4d0">AMADOP</text><line x1="940" y1="64" x2="940" y2="80" stroke="#d4a64a" stroke-width="1.1"/><line x1="840" y1="80" x2="1040" y2="80" stroke="#d4a64a" stroke-width="1.1"/><line x1="840" y1="80" x2="840" y2="100" stroke="#d4a64a" stroke-width="1.1"/><rect x="798.0" y="100" width="84" height="28" fill="none" stroke="#d4a64a" stroke-width="1.3"/><text x="840" y="119" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#d4a64a">auth</text><line x1="840" y1="128" x2="840" y2="144" stroke="#d4a64a" stroke-width="1.1"/><line x1="940" y1="80" x2="940" y2="100" stroke="#d4a64a" stroke-width="1.1"/><rect x="898.0" y="100" width="84" height="28" fill="none" stroke="#d4a64a" stroke-width="1.3"/><text x="940" y="119" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#d4a64a">posts</text><line x1="940" y1="128" x2="940" y2="144" stroke="#d4a64a" stroke-width="1.1"/><line x1="1040" y1="80" x2="1040" y2="100" stroke="#d4a64a" stroke-width="1.1"/><rect x="998.0" y="100" width="84" height="28" fill="none" stroke="#d4a64a" stroke-width="1.3"/><text x="1040" y="119" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#d4a64a">comments</text><line x1="1040" y1="128" x2="1040" y2="144" stroke="#d4a64a" stroke-width="1.1"/><line x1="840" y1="144" x2="1040" y2="144" stroke="#d4a64a" stroke-width="1.1"/><line x1="940" y1="144" x2="940" y2="156" stroke="#d4a64a" stroke-width="1.1"/><rect x="875.0" y="156" width="130" height="28" fill="none" stroke="#d4a64a" stroke-width="1.3"/><text x="940" y="175" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#d4a64a">notifications</text><line x1="940" y1="184" x2="940" y2="196" stroke="#d4a64a" stroke-width="1.1" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" values="16;0" dur="1s" repeatCount="indefinite"/></line><rect x="885.0" y="196" width="110" height="28" fill="none" stroke="#e8b923" stroke-width="1.3"/><text x="940" y="215" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#e8b923">postgres</text></g>
+<g transform="translate(1150,40)"><circle r="14" fill="url(#gold)"/><circle r="5" fill="url(#gold2)"/><circle r="1.5" fill="#0b0a08"/></g>
+</svg>
