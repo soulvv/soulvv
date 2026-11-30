@@ -1,312 +1,110 @@
-# `>_ BATSY`
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=800&lines=Cloud+Computing+Engineer+%7C+Developer;Building+things+that+probably+shouldn't+work;AWS+%7C+Azure+%7C+GCP+%7C+DevOps;Java+%7C+Python+%7C+JavaScript;Always+experimenting.+Always+breaking.+Always+learning." alt="Typing SVG" />
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=soulvv&label=PROFILE+VIEWS&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/followers/soulvv?label=Followers&style=flat" />
-  <img src="https://img.shields.io/github/stars/soulvv?label=Stars&style=flat" />
+  <img src="./assets/header.svg" width="100%" alt="BATSY — Cloud Computing Engineer · Developer" />
 </p>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=E8B923&center=true&vCenter=true&width=760&lines=Cloud+Computing+Engineer+%7C+Developer;Building+things+that+probably+shouldn't+work;AWS+%C2%B7+Azure+%C2%B7+GCP+%C2%B7+DevOps;Java+%C2%B7+Python+%C2%B7+JavaScript;Always+experimenting.+Always+breaking.+Always+learning." alt="Typing SVG" />
+</p>
 
-## `whoami`
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=soulvv&label=PROFILE%20VIEWS&color=d4a64a&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/soulvv?label=FOLLOWERS&style=flat-square&color=3d7fb3&labelColor=0b0a08" />
+  <img src="https://img.shields.io/github/stars/soulvv?label=STARS&style=flat-square&color=d9534a&labelColor=0b0a08" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" />
+
+```text
+THE SOUNDS OF BATSY ................................. 33⅓ RPM
+
+SIDE A                              SIDE B
+  A1  whoami                          B1  cloud/
+  A2  tech_stack                      B2  learning/
+  A3  projects/                       B3  leetcode/
+                                      B4  github_stats/
+                                      B5  outside_the_terminal
+```
+
+## `A1` ◐ whoami
 
 ```bash
 $ whoami
-
 Batsy
 
 $ cat /etc/profile
-
-B.Tech Cloud Computing Student
-Developer
-Cloud & DevOps Enthusiast
-Problem Solver
+B.Tech Cloud Computing Student · GLA University, Mathura
+Developer · Cloud & DevOps Enthusiast · Problem Solver
 Professional Experimenter
 ```
 
-I'm a **B.Tech Cloud Computing student at GLA University, Mathura**, interested in building systems that combine software engineering, cloud infrastructure and automation.
+I like taking an idea, throwing technology at it, breaking it repeatedly, figuring out *why* it broke, and eventually making it work.
 
-I like taking an idea, throwing technology at it, breaking it repeatedly, figuring out why it broke, and eventually making it work.
+**Currently exploring →** ☁️ cloud architecture · ⚙️ DevOps & IaC · 🧩 backend engineering · 🤖 machine learning · 🔐 cloud security · 🌐 multi-cloud systems · 🎮 interactive apps
 
-Currently exploring:
+<img src="./assets/divider.svg" width="100%" />
 
-* ☁️ Cloud Architecture
-* ⚙️ DevOps & Infrastructure as Code
-* 🧩 Backend Engineering
-* 🤖 Machine Learning
-* 🔐 Cloud Security
-* 🌐 Distributed & Multi-Cloud Systems
-* 🎮 Experimental / Interactive Applications
+## `A2` ◐ tech_stack
 
----
+| | |
+|:--|:--|
+| **Languages** | <img src="https://img.shields.io/badge/Java-0b0a08?style=for-the-badge&logo=openjdk&logoColor=e8b923"/> <img src="https://img.shields.io/badge/Python-0b0a08?style=for-the-badge&logo=python&logoColor=e8b923"/> <img src="https://img.shields.io/badge/JavaScript-0b0a08?style=for-the-badge&logo=javascript&logoColor=e8b923"/> <img src="https://img.shields.io/badge/TypeScript-0b0a08?style=for-the-badge&logo=typescript&logoColor=e8b923"/> <img src="https://img.shields.io/badge/SQL-0b0a08?style=for-the-badge&logo=postgresql&logoColor=e8b923"/> |
+| **Cloud** | <img src="https://img.shields.io/badge/AWS-3d7fb3?style=for-the-badge&logo=amazonaws&logoColor=white"/> <img src="https://img.shields.io/badge/Azure-3d7fb3?style=for-the-badge&logo=microsoftazure&logoColor=white"/> <img src="https://img.shields.io/badge/Google_Cloud-3d7fb3?style=for-the-badge&logo=googlecloud&logoColor=white"/> |
+| **DevOps** | <img src="https://img.shields.io/badge/Terraform-d9534a?style=for-the-badge&logo=terraform&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-d9534a?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Kubernetes-d9534a?style=for-the-badge&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/Jenkins-d9534a?style=for-the-badge&logo=jenkins&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-d9534a?style=for-the-badge&logo=linux&logoColor=white"/> <img src="https://img.shields.io/badge/Git-d9534a?style=for-the-badge&logo=git&logoColor=white"/> |
+| **Development** | <img src="https://img.shields.io/badge/React-ece4d0?style=for-the-badge&logo=react&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/Next.js-ece4d0?style=for-the-badge&logo=nextdotjs&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/Node.js-ece4d0?style=for-the-badge&logo=nodedotjs&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/Express-ece4d0?style=for-the-badge&logo=express&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/FastAPI-ece4d0?style=for-the-badge&logo=fastapi&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/Tailwind-ece4d0?style=for-the-badge&logo=tailwindcss&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/PostgreSQL-ece4d0?style=for-the-badge&logo=postgresql&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/MongoDB-ece4d0?style=for-the-badge&logo=mongodb&logoColor=0b0a08"/> |
+| **AI / CV** | <img src="https://img.shields.io/badge/TensorFlow-e8b923?style=for-the-badge&logo=tensorflow&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/OpenCV-e8b923?style=for-the-badge&logo=opencv&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/MediaPipe-e8b923?style=for-the-badge&logo=google&logoColor=0b0a08"/> <img src="https://img.shields.io/badge/NumPy-e8b923?style=for-the-badge&logo=numpy&logoColor=0b0a08"/> |
 
-## `tech_stack`
+<img src="./assets/divider.svg" width="100%" />
 
-### Languages
+## `A3` ◐ projects/
 
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+<a href="https://github.com/soulvv?tab=repositories&q=amadop">
+  <img src="./assets/amadop.svg" width="100%" alt="AMADOP" />
+</a>
 
-### Cloud
-
-<p>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-</p>
-
-### DevOps & Infrastructure
-
-<p>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
-
-### Development
-
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-### AI / Computer Vision
-
-<p>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-27338E?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
-
----
-
-# `projects/`
-
-## ☁️ Multi-Cloud E-Commerce
-
-A cloud-native e-commerce platform designed around multiple cloud providers.
-
-**Architecture**
-
-```text
-                    ┌─────────────────┐
-                    │    Frontend     │
-                    │   HTML / JS     │
-                    └────────┬────────┘
-                             │
-                    ┌────────▼────────┐
-                    │   API Gateway   │
-                    └────────┬────────┘
-                             │
-             ┌───────────────┼───────────────┐
-             ▼               ▼               ▼
-          AWS S3          Azure           Cloud APIs
-                         Functions
-                             │
-                        Cosmos DB
-```
-
-**Stack**
-
-`AWS` `Azure` `Terraform` `S3` `Lambda` `API Gateway` `DynamoDB` `Cosmos DB` `JavaScript`
-
-Features explored include:
-
-* Cloud-hosted frontend
-* Serverless APIs
-* Product APIs
-* Database migration across clouds
-* Google authentication
-* Shopping cart
-* Orders
-* Multi-cloud architecture
-
----
-
-## 📝 AMADOP
-
-A modular blogging platform built around independent backend services.
-
-```text
-                    AMADOP
-                       │
-        ┌──────────────┼──────────────┐
-        │              │              │
-      Auth           Posts         Comments
-        │              │              │
-        └──────────────┼──────────────┘
-                       │
-                 Notifications
-                       │
-                  PostgreSQL
-```
-
-**Stack**
+A modular blogging platform built from independent backend services — **auth**, **posts**, **comments** and **notifications** — each running in its own container on a shared PostgreSQL store. Explores service separation, API design, authentication and containerised development.
 
 `React` `Vite` `Tailwind CSS` `FastAPI` `Node.js` `PostgreSQL` `Docker Compose`
 
-The project explores service separation, backend APIs, authentication and containerized development.
+<br/>
 
----
+<a href="https://github.com/soulvv/miniSocialMediaPFs">
+  <img src="./assets/socialx.svg" width="100%" alt="SocialX" />
+</a>
 
-## ☁️ Multi-Cloud Federation
+A full-stack social media app: register, post, like and comment, with **real-time chat** over Socket.io, live notifications for likes and comments, and an **admin dashboard** for moderation. Deployed on Vercel.
 
-Exploring how applications can operate across:
+`React` `Vite` `Node.js` `Express` `MongoDB` `Socket.io`
 
-```text
-AWS  ──────────┐
-               │
-Azure ─────────┼──────> Multi-Cloud Architecture
-               │
-GCP  ──────────┘
-```
+<br/>
 
-Goals:
+<a href="https://github.com/soulvv/assetflow-ayush">
+  <img src="./assets/assetflow.svg" width="100%" alt="AssetFlow" />
+</a>
 
-* Reduce vendor lock-in
-* Improve resilience
-* Understand cross-cloud architecture
-* Compare cloud-native services
-* Design portable infrastructure
+An ERP-style enterprise asset & resource management system, built in an **8-hour hackathon** to replace spreadsheet tracking. Covers asset registration with QR tags, allocation and transfer approvals, room/vehicle/lab booking with conflict prevention, maintenance workflows, audit cycles, and KPI dashboards — with JWT auth and role-based access.
 
----
+`Next.js 15` `TypeScript` `Express` `Prisma` `PostgreSQL` `Docker` `Vercel` `Railway`
 
-## 🎮 Cloud Gaming Environment
+<img src="./assets/divider.svg" width="100%" />
 
-A browser-oriented experimental cloud gaming concept where:
+## `B1` ◑ cloud/
 
 ```text
-Player
-   │
-   ▼
-Browser
-   │
-   ▼
-Streaming Layer
-   │
-   ▼
-Host Machine
-   │
-   ▼
-Game
+AWS                         Azure               Infrastructure
+├── EC2      ├── DynamoDB   ├── Functions       ├── Terraform
+├── S3       ├── RDS        └── Cosmos DB       ├── Docker
+├── Lambda   ├── EBS / EFS                      ├── Kubernetes
+├── API GW   ├── IAM                            └── Jenkins
+             └── KMS
 ```
 
-The project explores remote execution, game streaming and browser-based interaction.
+## `B2` ◑ learning/
 
----
+`cloud architecture` · `distributed systems` · `DevOps` · `infrastructure as code` · `cloud security` · `networking` · `backend engineering` · `machine learning` · `DSA` · `system design`
 
-## 🤖 ML / Computer Vision Experiments
+## `B3` ◑ leetcode/
 
-I've experimented with:
-
-* OpenCV
-* MediaPipe
-* TensorFlow
-* DeepFace
-* NumPy
-* Gesture recognition
-* Face analysis
-* Interactive computer-vision interfaces
-
-One particularly fun direction:
-
-```text
-Camera
-   ↓
-Hand Detection
-   ↓
-Gesture Recognition
-   ↓
-JavaScript Event
-   ↓
-Interactive UI / Music / Game
-```
-
----
-
-# `cloud/`
-
-Things I have worked with or studied:
-
-```text
-AWS
-├── EC2
-├── S3
-├── Lambda
-├── API Gateway
-├── DynamoDB
-├── RDS
-├── EBS
-├── EFS
-├── IAM
-└── KMS
-
-Azure
-├── Functions
-└── Cosmos DB
-
-Infrastructure
-├── Terraform
-├── Docker
-├── Kubernetes
-└── Jenkins
-```
-
----
-
-# `learning/`
-
-Currently building deeper knowledge around:
-
-* Cloud architecture
-* Distributed systems
-* DevOps
-* Infrastructure as Code
-* Cloud security
-* Networking
-* Backend engineering
-* Machine learning
-* Data structures & algorithms
-* System design
-
----
-
-# `leetcode/`
-
-My preferred weapon for algorithmic combat:
-
-```text
-Java
-```
-
-I regularly work through problems involving:
-
-* Arrays
-* Strings
-* Hashing
-* Linked Lists
-* Stacks & Queues
-* Binary Search
-* Trees
-* Graphs
-* Dynamic Programming
-* Greedy algorithms
+Weapon of choice for algorithmic combat: **Java** — arrays, strings, hashing, linked lists, stacks & queues, binary search, trees, graphs, DP, greedy.
 
 ```java
 while (!problemSolved) {
@@ -318,88 +116,29 @@ while (!problemSolved) {
 }
 ```
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-# `github_stats/`
+## `B4` ◑ github_stats/
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soulvv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=soulvv&show_icons=true&count_private=true&hide_border=true&bg_color=0b0a08&title_color=e8b923&text_color=ece4d0&icon_color=3d7fb3&ring_color=d9534a" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soulvv&layout=compact&hide_border=true&bg_color=0b0a08&title_color=e8b923&text_color=ece4d0" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=soulvv&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=soulvv&hide_border=true&background=0b0a08&ring=e8b923&fire=d9534a&currStreakNum=ece4d0&sideNums=ece4d0&currStreakLabel=e8b923&sideLabels=e8b923&dates=9aa5a8&stroke=3d7fb3" />
+</p>
+
+## `B5` ◑ outside_the_terminal
+
+🎮 gaming · ✏️ sketching · 🎬 editing · 🧪 experimenting · 💻 building weird projects · ☁️ exploring the cloud
+
+I especially enjoy projects where software stops being just CRUD and starts becoming something *interactive*.
+
+<p align="center">
+  <a href="https://github.com/soulvv"><img src="https://img.shields.io/badge/GitHub-soulvv-0b0a08?style=for-the-badge&logo=github&logoColor=e8b923"/></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soulvv&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# `activity`
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=soulvv&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" />
-</p>
-
----
-
-# `outside_the_terminal`
-
-When I'm not fighting compiler errors:
-
-```text
-🎮 Gaming
-✏️ Sketching
-🎬 Editing
-🧪 Experimenting
-💻 Building weird projects
-☁️ Exploring cloud technologies
-```
-
-I especially enjoy projects where software stops being just CRUD and starts becoming something interactive.
-
----
-
-# `current_status`
-
-```text
-╔══════════════════════════════════════════════╗
-║                                              ║
-║  B.Tech Cloud Computing                      ║
-║  Building → Learning → Breaking → Rebuilding║
-║                                              ║
-║  ☁ Cloud                                     ║
-║  ⚙ DevOps                                    ║
-║  💻 Software                                 ║
-║  🤖 AI / ML                                  ║
-║  🎮 Experimental Projects                    ║
-║                                              ║
-╚══════════════════════════════════════════════╝
-```
-
----
-
-# `connect`
-
-<p align="center">
-
-<a href="https://github.com/soulvv">
-<img src="https://img.shields.io/badge/GitHub-soulvv-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-
-### `sudo apt install curiosity`
-
-**Build something. Break something. Learn something.**
-
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+  <img src="./assets/footer.svg" width="100%" alt="Build something. Break something. Learn something." />
 </p>
